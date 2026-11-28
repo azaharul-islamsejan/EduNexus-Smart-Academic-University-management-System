@@ -1,0 +1,12 @@
+{
+  "name": "edunexus",
+  "version": "1.0.0",
+  "description": "Smart Academic & University Management System",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^40.0.0"
+  }
+}

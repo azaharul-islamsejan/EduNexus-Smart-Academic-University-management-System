@@ -1,3 +1,299 @@
-<p>
-    this is for project
-</p>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EduNexus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h2>EduNexus</h2>
+
+        <ul>
+            <li data-page="dashboard" class="active">Dashboard</li>
+            <li data-page="students">Students</li>
+            <li data-page="teachers">Teachers</li>
+            <li data-page="courses">Courses</li>
+            <li data-page="attendance">Attendance</li>
+            <li data-page="results">Results & CGPA</li>
+            <li data-page="notice">Notice Board</li>
+        </ul>
+
+    </div>
+
+
+    <!-- Main Content -->
+
+    <div class="main">
+
+
+        <!-- Dashboard -->
+
+        <section id="dashboard" class="content-section active">
+
+            <h1>Dashboard</h1>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Students</h3>
+                    <p id="student-count">3</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Teachers</h3>
+                    <p id="teacher-count">3</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Courses</h3>
+                    <p id="course-count">3</p>
+                </div>
+
+                <div class="card">
+                    <h3>Departments</h3>
+                    <p>8</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Student Management -->
+
+        <section id="students" class="content-section">
+
+            <h1>Student Management</h1>
+
+            <div class="top-bar">
+
+                <button id="add-student">+ Add Student</button>
+
+                <input type="text" id="search-student"
+                placeholder="Search Student...">
+
+            </div>
+
+            <table id="student-table">
+
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Semester</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>101</td>
+                    <td>Azaharul Islam</td>
+                    <td>CSE</td>
+                    <td>2-1</td>
+                    <td><button class="delete-student">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Rahim Ahmed</td>
+                    <td>EEE</td>
+                    <td>3-1</td>
+                    <td><button class="delete-student">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Karim Hasan</td>
+                    <td>CSE</td>
+                    <td>1-2</td>
+                    <td><button class="delete-student">Delete</button></td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- Teacher Management -->
+
+        <section id="teachers" class="content-section">
+
+            <h1>Teacher Management</h1>
+
+            <div class="top-bar">
+
+                <button id="add-teacher">+ Add Teacher</button>
+
+                <input type="text" id="search-teacher"
+                placeholder="Search Teacher...">
+
+            </div>
+
+            <table id="teacher-table">
+
+                <tr>
+                    <th>Teacher ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Designation</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>T101</td>
+                    <td>Abdullah Al Mamun</td>
+                    <td>CSE</td>
+                    <td>Professor</td>
+                    <td><button class="delete-teacher">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>T102</td>
+                    <td>Mahmud Hasan</td>
+                    <td>EEE</td>
+                    <td>Assistant Professor</td>
+                    <td><button class="delete-teacher">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>T103</td>
+                    <td>Shahidul Islam</td>
+                    <td>CSE</td>
+                    <td>Lecturer</td>
+                    <td><button class="delete-teacher">Delete</button></td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- Course Management -->
+
+        <section id="courses" class="content-section">
+
+            <h1>Course Management</h1>
+
+            <div class="top-bar">
+
+                <button id="add-course">+ Add Course</button>
+
+                <input type="text" id="search-course"
+                placeholder="Search Course...">
+
+            </div>
+
+            <table id="course-table">
+
+                <tr>
+                    <th>Course ID</th>
+                    <th>Course Name</th>
+                    <th>Department</th>
+                    <th>Credit</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>CSE101</td>
+                    <td>Structured Programming</td>
+                    <td>CSE</td>
+                    <td>3</td>
+                    <td><button class="delete-course">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>CSE102</td>
+                    <td>Data Structures</td>
+                    <td>CSE</td>
+                    <td>3</td>
+                    <td><button class="delete-course">Delete</button></td>
+                </tr>
+
+                <tr>
+                    <td>EEE101</td>
+                    <td>Basic Electrical Engineering</td>
+                    <td>EEE</td>
+                    <td>3</td>
+                    <td><button class="delete-course">Delete</button></td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- Attendance -->
+
+        <section id="attendance" class="content-section">
+
+            <h1>Attendance Management</h1>
+
+            <p>Attendance Management Section</p>
+
+        </section>
+
+
+        <!-- Results -->
+
+        <section id="results" class="content-section">
+
+            <h1>Results & CGPA</h1>
+
+            <p>Results and CGPA Management Section</p>
+
+        </section>
+
+
+        <!-- Notice Board -->
+
+        <section id="notice" class="content-section">
+
+            <h1>Notice Board</h1>
+
+            <p>University Notice Board Section</p>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- Popup Form -->
+
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <h2 id="modal-title">Add Information</h2>
+
+            <form id="add-form">
+
+                <div id="form-fields"></div>
+
+                <div class="modal-buttons">
+
+                    <button type="submit" class="save-btn">
+                        Save
+                    </button>
+
+                    <button type="button" id="cancel-btn">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="renderer.js"></script>
+
+</body>
+</html>
